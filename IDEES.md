@@ -343,6 +343,23 @@
 
 ---
 
+## Veille du 2026-11-23
+
+> Générée par le skill `veille-mds`. WebFetch toujours en panne, 7ᵉ semaine, reconfirmé via sous-agent (voir `VEILLE/semaine-2026-11-23.md`).
+
+| # | Titre accrocheur | Angle | Format | Nature |
+|---|---|---|---|---|
+| 86 | Il y a 5 ans, lancer une formation prenait des mois. Aujourd'hui, les outils ont changé la donne | Tendance / positionnement | Carrousel | Vente |
+| 87 | Je n'ai pas besoin d'une équipe pour lancer quelque chose de sérieux. J'ai juste besoin des bons outils | Coulisses / mindset | Reel voix off | Valeur |
+| 88 | Les communautés qui achètent ensemble remplacent les marketplaces anonymes. Voici pourquoi je construis la mienne | Tendance / positionnement | Carrousel | Vente |
+| 89 | 🔴 Ce qui prenait des mois il y a 5 ans se fait maintenant en quelques jours. Et pourtant, tout le monde continue d'attendre "le bon moment" | Fort potentiel viral, contrarian | Reel voix off | Valeur |
+
+---
+
+*Prochaine vague d'idées : continuer la numérotation à partir de 90, ne jamais reformuler ni répéter les idées 1 à 89 ci-dessus.*
+
+---
+
 ## Suivi d'utilisation
 
 > Idées piochées pour un calendrier. Voir `CALENDRIER.md` pour le détail (jour, plateforme, déclinaisons).
