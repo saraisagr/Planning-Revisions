@@ -360,6 +360,23 @@
 
 ---
 
+## Veille du 2026-11-30
+
+> Générée par le skill `veille-mds`. WebFetch toujours en panne, 8ᵉ semaine, reconfirmé via sous-agent (voir `VEILLE/semaine-2026-11-30.md`). Virage cette semaine vers l'investissement/patrimoine (sources majoritairement nord-américaines) — idées adaptées à ta niche sans forcer le marché francophone.
+
+| # | Titre accrocheur | Angle | Format | Nature |
+|---|---|---|---|---|
+| 90 | De plus en plus de femmes investissent en France. Voici ce que ça change de gérer son argent soi-même | Tendance / positionnement | Carrousel | Vente |
+| 91 | On ne m'a jamais appris à investir selon mes objectifs de vie, seulement à "faire des rendements". Voici ce qui a changé | Mindset / éducatif | Reel voix off | Valeur |
+| 92 | Les femmes vont contrôler une part croissante de la richesse financière dans les années qui viennent. Mais ça ne veut rien dire si tu ne sais pas gérer la tienne aujourd'hui | Tendance / positionnement | Carrousel | Vente |
+| 93 | 🔴 Les outils financiers n'ont jamais été conçus pour toi. Alors j'ai appris à les utiliser quand même | Fort potentiel viral, contrarian | Reel voix off | Valeur |
+
+---
+
+*Prochaine vague d'idées : continuer la numérotation à partir de 94, ne jamais reformuler ni répéter les idées 1 à 93 ci-dessus.*
+
+---
+
 ## Suivi d'utilisation
 
 > Idées piochées pour un calendrier. Voir `CALENDRIER.md` pour le détail (jour, plateforme, déclinaisons).
