@@ -377,6 +377,23 @@
 
 ---
 
+## Veille du 2026-12-07
+
+> Générée par le skill `veille-mds`. WebFetch toujours en panne, 9ᵉ semaine, reconfirmé via sous-agent (voir `VEILLE/semaine-2026-12-07.md`).
+
+| # | Titre accrocheur | Angle | Format | Nature |
+|---|---|---|---|---|
+| 94 | Avoir une présence en ligne ne suffit plus. Ce qui compte, c'est comment tu distribues ton contenu | Tendance / positionnement | Carrousel | Vente |
+| 95 | Je sépare mes finances pro et perso depuis le premier euro. Voici pourquoi ça compte plus que tu ne le penses | Éducatif / coulisses | Reel voix off | Valeur |
+| 96 | Le UGC, ce n'est pas qu'une mode. Voici comment ça s'inscrit dans une vraie stratégie de revenus | Tendance / positionnement | Carrousel | Vente |
+| 97 | 🔴 On dit que l'authenticité est tendance. Pour moi, ce n'est pas une tendance, c'est la seule option | Fort potentiel viral, positionnement | Reel voix off | Valeur |
+
+---
+
+*Prochaine vague d'idées : continuer la numérotation à partir de 98, ne jamais reformuler ni répéter les idées 1 à 97 ci-dessus.*
+
+---
+
 ## Suivi d'utilisation
 
 > Idées piochées pour un calendrier. Voir `CALENDRIER.md` pour le détail (jour, plateforme, déclinaisons).
