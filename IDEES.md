@@ -394,6 +394,23 @@
 
 ---
 
+## Veille du 2026-12-14
+
+> Générée par le skill `veille-mds`. WebFetch toujours en panne, 10ᵉ semaine, reconfirmé via sous-agent (voir `VEILLE/semaine-2026-12-14.md`). Un chiffre trouvé (financement 150% plus élevé pour les hommes) n'était pas sourcé dans l'extrait consulté : volontairement non utilisé.
+
+| # | Titre accrocheur | Angle | Format | Nature |
+|---|---|---|---|---|
+| 98 | La confiance financière s'apprend. Une étude le confirme, ce n'est pas un trait de caractère | Statistique / positionnement | Carrousel | Vente |
+| 99 | Je ne possède pas Instagram. Voici pourquoi je construis aussi une liste email | Tendance / stratégie | Reel voix off | Valeur |
+| 100 | Ce qui n'a jamais changé après 100 idées de contenu | Coulisses / bilan | Carrousel | Vente |
+| 101 | 🔴 La confiance financière se construit en marchant, pas avant d'agir | Fort potentiel viral, mindset | Reel voix off | Valeur |
+
+---
+
+*Prochaine vague d'idées : continuer la numérotation à partir de 102, ne jamais reformuler ni répéter les idées 1 à 101 ci-dessus.*
+
+---
+
 ## Suivi d'utilisation
 
 > Idées piochées pour un calendrier. Voir `CALENDRIER.md` pour le détail (jour, plateforme, déclinaisons).
